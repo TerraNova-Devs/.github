@@ -29,7 +29,7 @@
 ### Vorbau
 | Plugin     | Platform | MC Versions          | Plugin Version |
 |------------|---------|----------------------|----------------|
-| [**Chunky**](https://modrinth.com/project/fALzjamp) | modrinth | 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | 1.5.66 |
+| [**Chunky**](https://modrinth.com/project/fALzjamp) | modrinth | 26.4 | 1.5.120 |
 
 ### Proxy
 | Plugin     | Platform | MC Versions          | Plugin Version |
